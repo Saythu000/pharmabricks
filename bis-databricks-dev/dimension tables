@@ -1,0 +1,22 @@
+1. Why a Surrogate hccKey?
+  Because the same HCCNumber (like 18) can have different meanings or descriptions depending on the Version (V22 vs
+  V24) or the Type. By hashing these four "Business Keys" together into a single hccKey, the system ensures that
+  every unique combination is uniquely identifiable in the Fact table.
+
+  2. Role in the Star Schema
+  In your platinum_factmemberrevenuegap, the hccKey is used to link a member's clinical gap to this table. This
+  allows the system to:
+   * Filter by Chronic vs. Non-Chronic conditions.
+   * Group gaps by HCC Version (e.g., comparing old risk models vs. new ones).
+   * Retrieve the correct HCC Description for a report without storing that long text in the Fact table millions of
+     times.
+
+  3. Data Loading Strategy (SCD Type 1)
+  As we saw in the dimHCC.json merge script, this table uses SCD Type 1 (Overwrite). 
+   * If a record matches the unique combination (Number, Year, Version, Type), it updates the HCCDescription or
+     IsChronic flag directly.
+   * It does not keep a history of changes like dimMember (SCD Type 2), because these medical definitions are
+     usually fixed for a given year and version.
+
+
+

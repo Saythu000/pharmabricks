@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XCSData>
+   <Interchange ElementDelim="*"
+                SegmentDelim="~"
+                SubElementDelim=":"
+                RepetitionDelim="^"
+                AuthorizationQual="00"
+                AuthorizationInfo="          "
+                SecurityQual="00"
+                SecurityInfo="          "
+                Date="230418"
+                Time="1230"
+                Version="00501"
+                ControlNumber="000000001"
+                AckRequested="0"
+                TestIndicator="T">
+      <SenderId Qualifier="ZZ">1234567890     </SenderId>
+      <ReceiverId Qualifier="ZZ">0987654321     </ReceiverId>
+      <Group GroupType="HC"
+             ApplSender="1234567890"
+             ApplReceiver="0987654321"
+             Date="20230418"
+             Time="1230"
+             ControlNumber="1"
+             StandardCode="X"
+             StandardVersion="005010X222A1">
+         <Transaction SegIdx="1"
+                      DocType="837"
+                      DocName="Health Care Claim"
+                      ControlNumber="0001"
+                      Version="005010X222A1">
+            <ST SegIdx="1">
+               <ST01>837</ST01>
+               <ST02>0001</ST02>
+               <ST03>005010X222A1</ST03>
+            </ST>
+            <BHT SegIdx="2">
+               <BHT01>0019</BHT01>
+               <BHT02>00</BHT02>
+               <BHT03>0123</BHT03>
+               <BHT04>20230418</BHT04>
+               <BHT05>1230</BHT05>
+               <BHT06>CH</BHT06>
+            </BHT>
+            <Loop_1000A>
+               <NM1 SegIdx="3">
+                  <NM101>41</NM101>
+                  <NM102>2</NM102>
+                  <NM103>TEST DOCTOR</NM103>
+                  <NM108>46</NM108>
+                  <NM109>1234567893</NM109>
+               </NM1>
+               <PER SegIdx="4">
+                  <PER01>IC</PER01>
+                  <PER02>JANE DOE</PER02>
+                  <PER03>TE</PER03>
+                  <PER04>5555555555</PER04>
+               </PER>
+            </Loop_1000A>
+            <Loop_2000A>
+               <HL SegIdx="5">
+                  <HL01>1</HL01>
+                  <HL03>20</HL03>
+                  <HL04>1</HL04>
+               </HL>
+               <PRV SegIdx="6">
+                  <PRV01>BI</PRV01>
+                  <PRV02>PXC</PRV02>
+                  <PRV03>207Q00000X</PRV03>
+               </PRV>
+               <Loop_2010AA>
+                  <NM1 SegIdx="7">
+                     <NM101>85</NM101>
+                     <NM102>2</NM102>
+                     <NM103>TEST BILLING</NM103>
+                     <NM108>XX</NM108>
+                     <NM109>1234567893</NM109>
+                  </NM1>
+                  <N3 SegIdx="8">
+                     <N301>123 MAIN ST</N301>
+                  </N3>
+                  <N4 SegIdx="9">
+                     <N401>ANYTOWN</N401>
+                     <N402>NY</N402>
+                     <N403>12345</N403>
+                  </N4>
+                  <REF SegIdx="10">
+                     <REF01>EI</REF01>
+                     <REF02>123456789</REF02>
+                  </REF>
+               </Loop_2010AA>
+            </Loop_2000A>
+            <Loop_2000B>
+               <HL SegIdx="11">
+                  <HL01>2</HL01>
+                  <HL02>1</HL02>
+                  <HL03>22</HL03>
+                  <HL04>0</HL04>
+               </HL>
+               <SBR SegIdx="12">
+                  <SBR01>P</SBR01>
+                  <SBR02>18</SBR02>
+                  <SBR09>CI</SBR09>
+               </SBR>
+               <Loop_2010BA>
+                  <NM1 SegIdx="13">
+                     <NM101>IL</NM101>
+                     <NM102>1</NM102>
+                     <NM103>DOE</NM103>
+                     <NM104>JOHN</NM104>
+                     <NM108>MI</NM108>
+                     <NM109>987654321</NM109>
+                  </NM1>
+                  <N3 SegIdx="14">
+                     <N301>456 OAK AVE</N301>
+                  </N3>
+                  <N4 SegIdx="15">
+                     <N401>SOMETOWN</N401>
+                     <N402>NY</N402>
+                     <N403>67890</N403>
+                  </N4>
+                  <DMG SegIdx="16">
+                     <DMG01>D8</DMG01>
+                     <DMG02>19800101</DMG02>
+                     <DMG03>M</DMG03>
+                  </DMG>
+               </Loop_2010BA>
+               <Loop_2300>
+                  <CLM SegIdx="17">
+                     <CLM01>CLM12345</CLM01>
+                     <CLM02>150</CLM02>
+                     <CLM05>
+                        <CLM05_01>11</CLM05_01>
+                        <CLM05_02>B</CLM05_02>
+                        <CLM05_03>1</CLM05_03>
+                     </CLM05>
+                     <CLM06>Y</CLM06>
+                     <CLM07>A</CLM07>
+                     <CLM08>Y</CLM08>
+                     <CLM09>I</CLM09>
+                  </CLM>
+                  <HI SegIdx="18">
+                     <HI01>
+                        <HI01_01>BK</HI01_01>
+                        <HI01_02>E119</HI01_02>
+                     </HI01>
+                  </HI>
+                  <Loop_2400>
+                     <LX SegIdx="19">
+                        <LX01>1</LX01>
+                     </LX>
+                     <SV1 SegIdx="20">
+                        <SV101>
+                           <SV101_01>HC</SV101_01>
+                           <SV101_02>99213</SV101_02>
+                        </SV101>
+                        <SV102>150</SV102>
+                        <SV103>UN</SV103>
+                        <SV104>1</SV104>
+                        <SV107>
+                           <SV107_01>1</SV107_01>
+                        </SV107>
+                     </SV1>
+                     <DTP SegIdx="21">
+                        <DTP01>472</DTP01>
+                        <DTP02>D8</DTP02>
+                        <DTP03>20230418</DTP03>
+                     </DTP>
+                  </Loop_2400>
+               </Loop_2300>
+            </Loop_2000B>
+            <SE SegIdx="22">
+               <SE01>23</SE01>
+               <SE02>0001</SE02>
+            </SE>
+         </Transaction>
+         <GE TransactionCount="1" ControlNumber="1"/>
+      </Group>
+      <IEA GroupCount="1" ControlNumber="000000001"/>
+   </Interchange>
+</XCSData>
